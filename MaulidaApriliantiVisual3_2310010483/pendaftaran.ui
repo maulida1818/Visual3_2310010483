@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>FormPendaftaran</class>
+ <widget class="QWidget" name="FormPendaftaran">
+  <property name="geometry"> <rect> <x>0</x> <y>0</y> <width>750</width> <height>600</height> </rect> </property>
+  <property name="windowTitle"> <string>Data Pendaftaran Perkara</string> </property>
+  <widget class="QWidget" name="formLayoutWidget">
+   <property name="geometry"> <rect> <x>50</x> <y>20</y> <width>450</width> <height>220</height> </rect> </property>
+   <layout class="QFormLayout" name="formLayout">
+    <item row="0" column="0"><widget class="QLabel" name="l1"><property name="text"><string>ID Pendaftaran</string></property></widget></item>
+    <item row="0" column="1"><widget class="QLineEdit" name="editID"/></item>
+    <item row="1" column="0"><widget class="QLabel" name="l2"><property name="text"><string>No Perkara</string></property></widget></item>
+    <item row="1" column="1"><widget class="QLineEdit" name="editNoPerkara"/></item>
+    <item row="2" column="0"><widget class="QLabel" name="l3"><property name="text"><string>Tgl Daftar</string></property></widget></item>
+    <item row="2" column="1"><widget class="QLineEdit" name="editTgl"/></item>
+    <item row="3" column="0"><widget class="QLabel" name="l4"><property name="text"><string>Jenis Perkara</string></property></widget></item>
+    <item row="3" column="1"><widget class="QLineEdit" name="editJenis"/></item>
+    <item row="4" column="0"><widget class="QLabel" name="l5"><property name="text"><string>Nama Pihak</string></property></widget></item>
+    <item row="4" column="1"><widget class="QLineEdit" name="editPihak"/></item>
+    <item row="5" column="0"><widget class="QLabel" name="l6"><property name="text"><string>Faktor Penyebab</string></property></widget></item>
+    <item row="5" column="1"><widget class="QLineEdit" name="editFaktor"/></item>
+    <item row="6" column="0"><widget class="QLabel" name="l7"><property name="text"><string>NIP Petugas</string></property></widget></item>
+    <item row="6" column="1"><widget class="QLineEdit" name="editNIP"/></item>
+   </layout>
+  </widget>
+  <widget class="QPushButton" name="btnSimpan"> <property name="geometry"> <rect> <x>60</x> <y>260</y> <width>90</width> <height>29</height> </rect> </property> <property name="text"> <string>Simpan</string> </property> </widget>
+  <widget class="QPushButton" name="btnHapus"> <property name="geometry"> <rect> <x>170</x> <y>260</y> <width>90</width> <height>29</height> </rect> </property> <property name="text"> <string>Hapus</string> </property> </widget>
+  <widget class="QPushButton" name="btnUbah"> <property name="geometry"> <rect> <x>280</x> <y>260</y> <width>90</width> <height>29</height> </rect> </property> <property name="text"> <string>Ubah</string> </property> </widget>
+  <widget class="QPushButton" name="btnBersih"> <property name="geometry"> <rect> <x>390</x> <y>260</y> <width>90</width> <height>29</height> </rect> </property> <property name="text"> <string>Bersih</string> </property> </widget>
+  <widget class="QTableWidget" name="tabelPendaftaran">
+   <property name="geometry"> <rect> <x>50</x> <y>310</y> <width>650</width> <height>250</height> </rect> </property>
+   <column><property name="text"><string>ID</string></property></column>
+   <column><property name="text"><string>No Perkara</string></property></column>
+   <column><property name="text"><string>Tgl Daftar</string></property></column>
+   <column><property name="text"><string>Jenis</string></property></column>
+   <column><property name="text"><string>Pihak</string></property></column>
+   <column><property name="text"><string>Faktor</string></property></column>
+   <column><property name="text"><string>NIP</string></property></column>
+  </widget>
+ </widget>
+ <resources/> <connections/>
+</ui>
